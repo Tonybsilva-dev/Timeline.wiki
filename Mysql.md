@@ -63,11 +63,31 @@ SHOW TABLES;
 ### CREATE TABLE
 
 ```mysql
-CREATE TABLE user (id int NOT NULL AUTO_INCREMENT, name VARCHAR(255), email VARCHAR(255), level VARCHAR(3), sex CHAR(1), birth DATE, status_id int(1), created_at DATE, updated_at DATE ,primary key(id));
+CREATE TABLE user (id int NOT NULL AUTO_INCREMENT, 
+name VARCHAR(255),
+user_name VARCHAR(255), 
+email VARCHAR(255), 
+level VARCHAR(3), 
+sex CHAR(1), 
+birth DATE,
+street VARCHAR(255),
+suite VARCHAR(255),
+city VARCHAR(255),
+zip_code VARCHAR(255),
+lat INT,
+log INT,
+phone VARCHAR(100),
+emergency_phone VARCHAR(100), 
+status_id int(1), 
+created_at DATE, 
+updated_at DATE ,
+primary key(id));
+
 SELECT * FROM user;
 DROP TABLE user;
 
 CREATE TABLE status (id int NOT NULL AUTO_INCREMENT, status VARCHAR(255), created_at TIMESTAMP, updated_at TIMESTAMP ,primary key(id));
+
 SELECT * FROM status;
 DROP TABLE status;
 ```

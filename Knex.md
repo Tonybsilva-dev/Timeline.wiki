@@ -106,6 +106,7 @@ npx knex migrate:list
 <h1 align="center"> Code Examples </h1>
 
 ### Migrate file
+#### Código usando Javascript moderno
 
 ```javascript
 exports.up = knex => knex.schema.createTable('users', table => {

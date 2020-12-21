@@ -76,7 +76,7 @@ module.exports = knex
 npx knex migrate:make yourname_migrate
 ```
 
-### Executar ultima migration (Method Up)
+### Executar ultima migrate (Method Up)
 
 ```sh
 npx knex migrate:latest 
@@ -151,7 +151,7 @@ npx knex seed:make 001_yourname_seed
 npx knex seed:run
 ```
 
-### Code Example
+<h1 align="center"> Code Examples </h1>
 
 ```javascript
 

@@ -43,6 +43,11 @@ sudo apt-get -f install
 sudo apt install sql-server
 ```
 
+Alterando a senha padrão do usuário root
+```mysql
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YourRootPassword';
+```
+
 ---
 
 <p align="center" > 

@@ -48,6 +48,19 @@ Alterando a senha padrão do usuário root
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YourRootPassword';
 ```
 
+Criando novo usuário
+```mysql
+CREATE USER 'newuser'@'localhost' IDENTIFIED BY '123546';
+```
+Garantindo privilégios ao novo usuário
+```mysql
+GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
+```
+
+Recarregando privilégios
+```mysql
+FLUSH PRIVILEGES;
+```
 ---
 
 <p align="center" > 

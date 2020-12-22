@@ -61,6 +61,24 @@ Recarregando privilégios
 ```mysql
 FLUSH PRIVILEGES;
 ```
+
+### Como atribuir permissões de usuário distintas
+
+
+Aqui está uma lista curta de outras permissões comuns possíveis das quais os usuários podem usufruir.
+
+1. ALL PRIVILEGES — como vimos anteriormente, isso garante ao usuário do MySQL acesso completo a um banco de dados (ou, se nenhum banco de dados for selecionado, acesso global a todo o sistema)
+2. CREATE — permite criar novas tabelas ou bancos de dados
+3. DROP — permite deletar tabelas ou bancos de dados
+4. DELETE — permite excluir linhas de tabelas
+5. INSERT — permite inserir linhas em tabelas
+6. SELECT - permite usar o comando SELECT para ler os bancos de dados
+7. UPDATE — permite atualizar linhas de tabelas
+8. GRANT OPTION — permite conceder ou remover privilégios de outros usuários
+
+```mysql
+GRANT type_of_permission ON database_name.table_name TO 'username'@'localhost';
+```
 ---
 
 <p align="center" > 

@@ -86,6 +86,16 @@ GRANT type_of_permission ON database_name.table_name TO 'username'@'localhost';
 REVOKE type_of_permission ON database_name.table_name FROM 'username'@'localhost';
 ```
 
+### Revisando permissões de um usuário
+```mysql
+SHOW GRANTS FOR 'username'@'localhost';
+```
+
+### Deletando um usuário
+```mysql
+DROP USER 'username'@'localhost';
+```
+
 ---
 
 <p align="center" > 

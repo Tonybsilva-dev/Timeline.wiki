@@ -43,21 +43,21 @@ sudo apt-get -f install
 sudo apt install sql-server
 ```
 
-Alterando a senha padrão do usuário root
+### Alterando a senha padrão do usuário root
 ```mysql
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'YourRootPassword';
 ```
 
-Criando novo usuário
+### Criando novo usuário
 ```mysql
 CREATE USER 'newuser'@'localhost' IDENTIFIED BY '123546';
 ```
-Garantindo privilégios ao novo usuário
+### Garantindo privilégios ao novo usuário
 ```mysql
 GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
 ```
 
-Recarregando privilégios
+### Recarregando privilégios
 ```mysql
 FLUSH PRIVILEGES;
 ```
@@ -80,7 +80,7 @@ Aqui está uma lista curta de outras permissões comuns possíveis das quais os 
 GRANT type_of_permission ON database_name.table_name TO 'username'@'localhost';
 ```
 
-Revogando privilégios (caso necessário)
+### Revogando privilégios (caso necessário)
 
 ```mysql
 REVOKE type_of_permission ON database_name.table_name FROM 'username'@'localhost';

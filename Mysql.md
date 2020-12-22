@@ -79,6 +79,13 @@ Aqui está uma lista curta de outras permissões comuns possíveis das quais os 
 ```mysql
 GRANT type_of_permission ON database_name.table_name TO 'username'@'localhost';
 ```
+
+Revogando privilégios (caso necessário)
+
+```mysql
+REVOKE type_of_permission ON database_name.table_name FROM 'username'@'localhost';
+```
+
 ---
 
 <p align="center" > 

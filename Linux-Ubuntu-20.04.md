@@ -183,3 +183,15 @@ sudo add-apt-repository ppa:atareao/telegram
 sudo apt update && sudo apt install telegram
 ```
 
+
+<p align="center" > 
+<img src="https://linuxnewbiesince1996.files.wordpress.com/2020/02/1.png?w=616" alt="Minha Figura" width="300px" />
+</p> 
+
+### Timeshift (Backups)
+
+```sh
+sudo add-apt-repository -y ppa:teejee2008/timeshift
+sudo apt-get update
+sudo apt-get install timeshift
+```
